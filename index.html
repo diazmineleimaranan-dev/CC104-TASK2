@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+
+    <style>
+        body {
+            background-color: pink;
+            color: darkblue;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: white;
+            border: 3px solid darkblue;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 600px;
+            width: 90%;
+            box-shadow: 0 0 15px rgba(0, 0, 139, 0.3);
+        }
+
+        /* TITLE BOX — LIGHT BLUE BACKGROUND */
+        .title-box {
+            background-color: lightblue; /* Light blue box */
+            border: 2px solid darkblue;
+            border-radius: 25px;
+            padding: 12px 25px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+            margin: 0;
+            font-size: 32px;
+        }
+
+        hr {
+            border: 1px solid darkblue;
+            margin: 0 0 25px 0;
+        }
+
+        .intro-box {
+            background-color: pink;
+            border: 2px solid darkblue;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .intro-box p {
+            color: darkblue;
+            line-height: 1.8;
+            text-align: center;
+            margin: 0;
+        }
+
+        .image-box {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 15px;
+            border: 3px solid darkblue;
+        }
+
+        .button-box {
+            text-align: center;
+        }
+
+        button {
+            background-color: pink;
+            color: darkblue;
+            border: 2px solid darkblue;
+            padding: 12px 30px;
+            font-size: 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            color: pink;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- TITLE WITH LIGHT BLUE BOX -->
+        <div class="title-box">
+            <h1>My First Webpage</h1>
+        </div>
+        <hr>
+
+        <!-- INTRODUCTION BOX -->
+        <div class="intro-box">
+            <p>
+                Hello! My name is Diazmine Lei B. Maranan. I am currently a 2nd-year college student taking up Bachelor of Science in Information Technology at Bestlino College of the Philippines. In my free time, I enjoy watching K-dramas, as well as psychological and horror movies. I also love playing with my dog and spending quality time with my family.
+            </p>
+        </div>
+
+        <!-- IMAGE BOX -->
+        <div class="image-box">
+            <img src="YOUR_IMAGE_LINK_HERE" alt="Diazmine Lei B. Maranan">
+        </div>
+
+        <!-- BUTTON BOX -->
+        <div class="button-box">
+            <button onclick="showMessage()">Click Me</button>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT MESSAGE -->
+    <script>
+        function showMessage() {
+            alert("Annyeong! I hope you enjoy my webpage!");
+        }
+    </script>
+
+</body>
+  </html>
